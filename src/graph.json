@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "girl",
+      "group": 0,
+      "x": 70,
+      "y": 207,
+      "w": 298,
+      "h": 246,
+      "kind": "IMAGE",
+      "title": "Référence personnage",
+      "note": "Dessin de référence",
+      "asset": "girl"
+    },
+    {
+      "id": "scene",
+      "group": 1,
+      "x": 70,
+      "y": 649,
+      "w": 298,
+      "h": 226,
+      "kind": "IMAGE",
+      "title": "Berge au couchant",
+      "note": "Lumière de fin de journée",
+      "asset": "bg"
+    },
+    {
+      "id": "base",
+      "group": 3,
+      "x": 70,
+      "y": 1071,
+      "w": 298,
+      "h": 213,
+      "kind": "IMAGE",
+      "title": "Pose de départ",
+      "note": "Silhouette et point de contact",
+      "asset": "river"
+    },
+    {
+      "id": "face",
+      "group": 0,
+      "x": 470,
+      "y": 173,
+      "w": 304,
+      "h": 189,
+      "kind": "CADRE",
+      "title": "Visage & coiffure",
+      "note": "Mèche courbe · barrette jaune",
+      "asset": "face"
+    },
+    {
+      "id": "palette",
+      "group": 0,
+      "x": 470,
+      "y": 402,
+      "w": 304,
+      "h": 152,
+      "kind": "COULEUR",
+      "title": "Palette du plan",
+      "note": "Veste, cheveux et pelage",
+      "asset": "swatches"
+    },
+    {
+      "id": "cam",
+      "group": 0,
+      "x": 470,
+      "y": 593,
+      "w": 304,
+      "h": 180,
+      "kind": "CADRE",
+      "title": "Appareil compact",
+      "note": "Boîtier argenté · dragonne",
+      "asset": "cam"
+    },
+    {
+      "id": "light",
+      "group": 1,
+      "x": 470,
+      "y": 809,
+      "w": 304,
+      "h": 117,
+      "kind": "LUMIÈRE",
+      "title": "Lumière latérale",
+      "note": "Ombres douces au sol",
+      "asset": ""
+    },
+    {
+      "id": "axis",
+      "group": 1,
+      "x": 470,
+      "y": 960,
+      "w": 304,
+      "h": 117,
+      "kind": "CAMÉRA",
+      "title": "Hauteur des yeux",
+      "note": "Au niveau du chat · profil",
+      "asset": ""
+    },
+    {
+      "id": "cat",
+      "group": 3,
+      "x": 470,
+      "y": 1113,
+      "w": 304,
+      "h": 186,
+      "kind": "CADRE",
+      "title": "Chat roux et blanc",
+      "note": "Pelage et proportions",
+      "asset": "cat"
+    },
+    {
+      "id": "looks",
+      "group": 0,
+      "x": 899,
+      "y": 251,
+      "w": 304,
+      "h": 151,
+      "kind": "RÉFÉRENCE",
+      "title": "Identité visuelle",
+      "note": "Visage · tenue · accessoire",
+      "asset": ""
+    },
+    {
+      "id": "color",
+      "group": 1,
+      "x": 899,
+      "y": 531,
+      "w": 304,
+      "h": 154,
+      "kind": "COULEUR",
+      "title": "Accord des teintes",
+      "note": "Ciel bleu pâle · lumière dorée",
+      "asset": "swatches"
+    },
+    {
+      "id": "space",
+      "group": 1,
+      "x": 899,
+      "y": 806,
+      "w": 304,
+      "h": 173,
+      "kind": "CADRAGE",
+      "title": "Plan à deux",
+      "note": "Fille à gauche · chat à droite",
+      "asset": "river"
+    },
+    {
+      "id": "gesture",
+      "group": 3,
+      "x": 899,
+      "y": 1086,
+      "w": 304,
+      "h": 181,
+      "kind": "GESTE",
+      "title": "Main tendue",
+      "note": "La main attend près du front",
+      "asset": "hand"
+    },
+    {
+      "id": "frame",
+      "group": 2,
+      "x": 1334,
+      "y": 277,
+      "w": 309,
+      "h": 246,
+      "kind": "IMAGE",
+      "title": "Première image",
+      "note": "Image de départ · 16:9",
+      "asset": "river"
+    },
+    {
+      "id": "timing",
+      "group": 3,
+      "x": 1334,
+      "y": 624,
+      "w": 309,
+      "h": 153,
+      "kind": "ANIMATION",
+      "title": "Rythme du geste",
+      "note": "Approche → contact → pause",
+      "asset": "track"
+    },
+    {
+      "id": "touch",
+      "group": 3,
+      "x": 1334,
+      "y": 889,
+      "w": 309,
+      "h": 181,
+      "kind": "CADRE",
+      "title": "Contact",
+      "note": "Le regard suit la main",
+      "asset": "hand"
+    },
+    {
+      "id": "react",
+      "group": 3,
+      "x": 1334,
+      "y": 1145,
+      "w": 309,
+      "h": 118,
+      "kind": "JEU",
+      "title": "Expression",
+      "note": "Sourire discret · regard baissé",
+      "asset": ""
+    },
+    {
+      "id": "video",
+      "group": 2,
+      "x": 1765,
+      "y": 290,
+      "w": 271,
+      "h": 203,
+      "kind": "CLIP",
+      "title": "Animation du plan",
+      "note": "Image animée · 10 s",
+      "asset": "film03"
+    },
+    {
+      "id": "key",
+      "group": 2,
+      "x": 1765,
+      "y": 596,
+      "w": 271,
+      "h": 163,
+      "kind": "MONTAGE",
+      "title": "Images repères",
+      "note": "Début · milieu · fin",
+      "asset": "strip"
+    },
+    {
+      "id": "detail",
+      "group": 3,
+      "x": 1765,
+      "y": 895,
+      "w": 271,
+      "h": 187,
+      "kind": "CADRE",
+      "title": "Détail du geste",
+      "note": "Main et museau",
+      "asset": "hand"
+    },
+    {
+      "id": "duration",
+      "group": 2,
+      "x": 1765,
+      "y": 1153,
+      "w": 271,
+      "h": 118,
+      "kind": "LECTURE",
+      "title": "Durée du plan",
+      "note": "Séquence continue · 10 s",
+      "asset": ""
+    },
+    {
+      "id": "out",
+      "group": 4,
+      "x": 2140,
+      "y": 568,
+      "w": 384,
+      "h": 374,
+      "kind": "SORTIE",
+      "title": "Prise retenue",
+      "note": "Lecture du plan   /   00:10",
+      "asset": "monitor"
+    }
+  ],
+  "edges": [
+    {
+      "a": "girl",
+      "b": "face"
+    },
+    {
+      "a": "girl",
+      "b": "palette"
+    },
+    {
+      "a": "girl",
+      "b": "cam"
+    },
+    {
+      "a": "scene",
+      "b": "light"
+    },
+    {
+      "a": "scene",
+      "b": "axis"
+    },
+    {
+      "a": "base",
+      "b": "cat"
+    },
+    {
+      "a": "base",
+      "b": "axis"
+    },
+    {
+      "a": "face",
+      "b": "looks"
+    },
+    {
+      "a": "palette",
+      "b": "looks"
+    },
+    {
+      "a": "cam",
+      "b": "looks"
+    },
+    {
+      "a": "palette",
+      "b": "color"
+    },
+    {
+      "a": "light",
+      "b": "color"
+    },
+    {
+      "a": "axis",
+      "b": "space"
+    },
+    {
+      "a": "cat",
+      "b": "gesture"
+    },
+    {
+      "a": "axis",
+      "b": "gesture"
+    },
+    {
+      "a": "looks",
+      "b": "frame"
+    },
+    {
+      "a": "color",
+      "b": "frame"
+    },
+    {
+      "a": "space",
+      "b": "frame"
+    },
+    {
+      "a": "gesture",
+      "b": "timing"
+    },
+    {
+      "a": "gesture",
+      "b": "touch"
+    },
+    {
+      "a": "gesture",
+      "b": "react"
+    },
+    {
+      "a": "frame",
+      "b": "video"
+    },
+    {
+      "a": "timing",
+      "b": "video"
+    },
+    {
+      "a": "timing",
+      "b": "key"
+    },
+    {
+      "a": "touch",
+      "b": "key"
+    },
+    {
+      "a": "touch",
+      "b": "detail"
+    },
+    {
+      "a": "react",
+      "b": "detail"
+    },
+    {
+      "a": "react",
+      "b": "duration"
+    },
+    {
+      "a": "video",
+      "b": "out"
+    },
+    {
+      "a": "key",
+      "b": "out"
+    },
+    {
+      "a": "detail",
+      "b": "out"
+    },
+    {
+      "a": "duration",
+      "b": "out"
+    }
+  ],
+  "image_keys": [
+    "river",
+    "girl",
+    "face",
+    "cam",
+    "cat",
+    "bg",
+    "film01",
+    "film02",
+    "film03",
+    "film04",
+    "film05",
+    "hand"
+  ]
+}
