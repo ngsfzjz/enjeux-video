@@ -1,0 +1,76 @@
+<dialog id="export" aria-labelledby="export-title">
+  <div class="export-top">
+    <span class="mark" data-icon="graph"></span>
+    <strong class="project">La berge</strong><span class="crumb">/</span>
+    <h2 id="export-title">Exporter le plan</h2>
+    <div class="spacer"></div>
+    <button class="btn iconBtn" data-icon="full" id="export-full" title="Plein écran (F)" aria-label="Plein écran"></button>
+    <button class="btn iconBtn" data-icon="close" data-close title="Retour au graphe (Échap)" aria-label="Retour au graphe"></button>
+  </div>
+  <div class="export-body">
+    <section class="export-preview" aria-label="Aperçu du plan et sources">
+      <div class="export-monitor">
+        <video id="export-video" muted playsinline preload="metadata" aria-label="Yuki et le chat au bord de la rivière"></video>
+        <div class="export-transport">
+          <button id="export-play" type="button" aria-label="Lire l’aperçu" data-icon="play"></button>
+          <span id="export-time">0:00</span>
+          <input type="range" id="export-seek" aria-label="Parcourir la vidéo" min="0" max="10" value="0" step="0.01">
+          <span id="export-end">0:10</span>
+          <button id="export-sound" aria-label="Activer le son" title="Activer le son">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 9h4l5-4v14l-5-4H3z"/>
+              <path class="muted" d="m16 10 5 5m0-5-5 5"/>
+              <path class="audible" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
+            </svg>
+          </button>
+        </div>
+        <p id="export-fallback" hidden>Aperçu fixe · La vidéo reste disponible au téléchargement.</p>
+      </div>
+      <div class="export-refs">
+        <div class="export-ref">
+          <img id="credit-character" alt="">
+          <div><span>Personnage original</span><strong>Yuki, créée par Sophie</strong></div>
+        </div>
+        <div class="export-ref">
+          <img id="credit-scene" alt="">
+          <div><span>Génération par IA</span><strong>Décor et animation · Updream</strong></div>
+        </div>
+      </div>
+    </section>
+    <section class="export-writing" aria-labelledby="credit-prompt">
+      <h1 id="credit-prompt"><em>Et moi,</em> j’ai fait quoi ?</h1>
+      <p id="credit-instruction">Décris précisément ta contribution personnelle.</p>
+      <div class="credit-box">
+        <div class="credit-caption">
+          <label for="credit-text" data-icon="edit">Ma contribution</label>
+          <span>Lucas</span>
+        </div>
+        <textarea id="credit-text" rows="5" spellcheck="false" maxlength="500" required
+          aria-describedby="credit-instruction credit-error" placeholder="J’ai choisi…"></textarea>
+        <div class="credit-meta">
+          <button type="button" id="credit-replay" data-icon="reset" title="Rejouer la saisie (R)">Rejouer la saisie</button>
+          <span id="credit-count"></span>
+        </div>
+      </div>
+      <div class="credit-under">
+        <span id="credit-save" role="status"></span>
+        <span id="credit-error" role="alert" hidden>Décris ta contribution avant d’exporter les crédits.</span>
+      </div>
+    </section>
+  </div>
+  <div class="export-bottom">
+    <div class="export-file">
+      <span data-icon="film"></span>
+      <div><strong id="export-filename">La_berge.zip</strong><span id="export-info"></span></div>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn" type="button" id="credit-copy" data-icon="copy">Copier les crédits</button>
+    <select id="export-format" aria-label="Contenu de l’export">
+      <option value="zip">Vidéo + crédits (.zip)</option>
+      <option value="mp4">Vidéo seule (.mp4)</option>
+      <option value="txt">Crédits seuls (.txt)</option>
+    </select>
+    <button class="btn solid" id="export-download" data-icon="download">Exporter</button>
+    <span id="export-status" role="status"></span>
+  </div>
+</dialog>

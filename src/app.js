@@ -233,6 +233,7 @@ document.addEventListener('keydown',e=>{
   else if(gesture)return;
   else if(k==='0'){e.preventDefault();fit();}else if(k==='f'){e.preventDefault();fullscreen();}
   else if(k==='v'){e.preventDefault();openPlayer();}else if(k==='t'){e.preventDefault();beginTour();}
+  else if(k==='e'){e.preventDefault();$('export-open').click();}
   else if(k==='n'){e.preventDefault();openEditor();}else if(k==='delete'||k==='backspace'){e.preventDefault();removeSel();}
   else if(k==='?')$('help').click();
 });

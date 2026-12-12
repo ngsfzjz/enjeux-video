@@ -21,6 +21,9 @@ def build():
     data = json.dumps(graph, ensure_ascii=False, separators=(',', ':'))
     for token, value in (('@@DATA@@', data),
                          ('@@VIDEO@@', data_url(ROOT / 'media' / 'la-berge.mp4', 'video/mp4')),
+                         ('@@EXPORT_CSS@@', (ROOT / 'src' / 'export.css').read_text(encoding='utf-8')),
+                         ('@@EXPORT_VIEW@@', (ROOT / 'src' / 'export.html').read_text(encoding='utf-8')),
+                         ('@@EXPORT_JS@@', (ROOT / 'src' / 'export.js').read_text(encoding='utf-8')),
                          ('@@APP@@', script)):
         if template.count(token) != 1:
             raise ValueError('Missing or duplicated template token: ' + token)
